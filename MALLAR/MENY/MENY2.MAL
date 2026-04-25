@@ -1,0 +1,13 @@
+[Mall]
+Namn=Norrköping Energi AB - /
+Antal=-1
+
+[Meny]
+Start=<CENTER><TABLE>
+Slut=</TABLE></CENTER>
+RadStart=<TR><TD><FONT SIZE=+1>
+RadSlut=</FONT></TD>
+TaBort=<IMG SRC="indent.gif">
+
+[Filer]
+meny\indent.gif=indent.gif

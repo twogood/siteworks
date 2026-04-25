@@ -1,0 +1,11 @@
+[Mall]
+Namn=Norrköping Energi AB - Menysida
+Fil=menysida.htm
+Typ=2
+
+[Fält]
+Info=TEXT
+Undersidor=menu
+
+[Filer]
+logo192.gif=logo192.gif

@@ -1,0 +1,11 @@
+[Mall]
+Namn=Norrköping Energi AB - Framsida
+Fil=framsida.htm
+Typ=1
+
+[Fält]
+Löpsedel=TEXT
+Info=TEXT
+
+[Filer]
+logo320.gif=logo320.gif

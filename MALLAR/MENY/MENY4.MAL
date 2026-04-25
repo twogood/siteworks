@@ -1,0 +1,9 @@
+[Mall]
+Namn=Norrköping Energi AB - Punktlista
+Antal=-1
+
+[Meny]
+Start=<CENTER><TABLE><TR><TD><FONT SIZE=+1><UL>
+RadStart=<LI>
+RadSlut=
+Slut=</UL></FONT></TABLE></CENTER>
